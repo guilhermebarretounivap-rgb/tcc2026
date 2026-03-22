@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Helloword</string>
+    <string name="title_activity_tela_cadastro">TelaCadastro</string>
+    <string name="title_activity_tela_home_pai">TelaHomePai</string>
 </resources>
